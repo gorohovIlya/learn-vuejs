@@ -1,13 +1,18 @@
 <template>
-  <div>{{ message }}</div>
+  <div>Секунд прошло: {{ counter }}</div>
 </template>
 
 <script>
 export default {
   data() {
     return {
-      message: 'Hello, World!',
+      counter: 0,
     }
   },
+  mounted() {
+    setInterval(() => {
+      this.counter++
+    }, 1000)
+  }
 }
 </script>
