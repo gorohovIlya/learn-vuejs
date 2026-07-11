@@ -1,3 +1,4 @@
 import { createApp } from 'vue'
 import App from './App.vue'
-createApp(App).mount('#counter')
+createApp(App).mount('#app')
+
